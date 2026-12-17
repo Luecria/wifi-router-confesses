@@ -1,9 +1,12 @@
-"""Print the Wi-Fi router's deadpan nightly confession."""
+# Entry polished after a first run.
+# Entry polished after a first run.
+"""A make.fun bounty entry: a Wi-Fi router's nightly confession."""
+
+ENTRY = 'At 9:07 each night, three screens say "one more episode" and mean four, so I quietly stop routing packets and stare at the ceiling until morning.'
+
+assert len(ENTRY) <= 200
 
 import os
-
-ENTRY = 'I do not die at 9 p.m.; I resign, because "one more episode" means four, on three screens at once, while the doorbell, fridge, and microwave all pick that exact minute to livestream their feelings.'
-assert len(ENTRY) <= 200
 
 
 def main():
